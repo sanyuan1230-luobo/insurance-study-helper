@@ -1,0 +1,14 @@
+{
+  "name": "新加坡保险资格考试学习助手",
+  "short_name": "保险学习助手",
+  "description": "背术语、记录思维导图、练习模拟题",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#174c43",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
+
