@@ -4,7 +4,17 @@
 
 ## 隐私与数据
 
-GitHub Pages 网站可公开访问。应用不要求登录；学习记录、导图和导入题库保存在各自浏览器的本机存储中，不会自动传到 GitHub。跨设备转移请使用应用内的 JSON 备份与导入。
+GitHub Pages 网站可公开访问。登录跨设备同步账号后，术语、掌握情况、打卡、导图、模拟题库和练习记录会保存到 Supabase。未登录时，数据只保存在当前浏览器。
+
+## 配置跨设备同步
+
+1. 创建 Supabase 项目，在 Project Settings > API 中复制 Project URL 和 Publishable key。
+2. 在项目 SQL Editor 中运行 `supabase-schema.sql`。表启用行级安全策略，每个账号只能读写自己的学习数据。
+3. 把 `sync-config.js` 中的 `url` 和 `publishableKey` 填好。这里仅放 Publishable key；不要放 secret 或 service_role key。
+4. 在 Supabase Authentication 的 URL Configuration 中，把 Site URL 和 Redirect URLs 设为 `https://sanyuan1230-luobo.github.io/insurance-study-helper/`。
+5. 将更新后的文件发布到 Pages。用户可在应用“备份与导入”页面创建账号并登录；各设备使用同一账号即可自动同步。
+
+首次登录会合并本机和云端已有内容。新增或编辑内容会自动上传，其他已登录设备会收到更新。建议仍定期下载 JSON 备份。
 
 ## 题库
 
