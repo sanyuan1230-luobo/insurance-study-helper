@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174c43">
+  <meta name="description" content="新加坡保险资格考试学习助手：背术语、记思维导图、练模拟题。">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="app.css">
+  <title>保险考试学习助手</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="保险考试学习助手首页">
+        <span class="brand-mark">保</span>
+        <span><strong>学习助手</strong><small>新加坡保险资格考试</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-item active" data-page="study"><span>▣</span>每日背词</button>
+        <button class="nav-item" data-page="mindmap"><span>✳</span>思维导图</button>
+        <button class="nav-item" data-page="exam"><span>✓</span>模拟考试</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><span class="streak-icon">✦</span><div><strong id="streak-count">0 天</strong><small>连续学习</small></div></div>
+        <button class="nav-item secondary" data-page="data"><span>⇅</span>备份与导入</button>
+      </div>
+      <div class="local-note">数据保存在当前浏览器<br>可用备份文件转移到另一台设备</div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><div class="eyebrow" id="today-label">今天</div><h1 id="page-title">每日背词</h1></div>
+        <button class="icon-button" data-page="data" title="备份与导入" aria-label="备份与导入">⇅</button>
+      </header>
+
+      <section class="page active" id="page-study">
+        <div class="hero-card">
+          <div><div class="eyebrow light">小步积累，记得更牢</div><h2>今天也来学一点</h2><p>选出术语的中文意思，完成今日学习打卡。</p></div>
+          <div class="hero-progress"><div class="ring"><span id="daily-ring">0%</span></div><small>今日完成</small></div>
+        </div>
+        <div class="toolbar study-toolbar">
+          <label>考试<select id="study-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label>
+          <label>章节<select id="study-chapter"></select></label>
+          <label>每日题量<select id="daily-limit"><option value="5">5 个</option><option value="10" selected>10 个</option><option value="15">15 个</option><option value="20">20 个</option></select></label>
+          <div class="bank-summary" id="term-bank-summary"></div>
+          <button class="button quiet" id="manage-terms">管理术语</button>
+        </div>
+        <div class="study-layout">
+          <section class="card quiz-card" id="daily-quiz">
+            <div class="quiz-meta"><span class="pill" id="quiz-chapter-label">HI · Chapter 1</span><span id="quiz-progress">第 1 / 10 题</span></div>
+            <div class="question-label">这个英文术语对应哪个中文意思？</div>
+            <h2 class="term-word" id="quiz-term">healthcare system</h2>
+            <div class="answer-list" id="answer-list"></div>
+            <div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div>
+            <div class="quiz-actions"><button class="button primary" id="next-question" disabled>下一题 <span>→</span></button></div>
+          </section>
+          <aside class="card side-card">
+            <div class="side-heading"><div><span class="eyebrow">学习概况</span><h3>本周打卡</h3></div><span class="calendar-icon">▦</span></div>
+            <div class="week-grid" id="week-grid"></div>
+            <div class="divider"></div>
+            <div class="metric-row"><span>已掌握术语</span><strong id="mastered-count">0</strong></div>
+            <div class="metric-row"><span>术语总数</span><strong id="total-terms">0</strong></div>
+            <p class="helper-text">完成当天题目后会自动打卡。错题会稍后再出现。</p>
+          </aside>
+        </div>
+        <section class="card term-list-card">
+          <div class="section-heading"><div><span class="eyebrow">随时补充</span><h3>本章术语</h3></div><button class="button quiet small" id="add-term-shortcut">＋ 添加术语</button></div>
+          <div class="term-table-wrap"><table><thead><tr><th>英文</th><th>中文提示</th><th>掌握情况</th><th></th></tr></thead><tbody id="term-table"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="page" id="page-mindmap">
+        <div class="page-intro"><div><span class="eyebrow">把知识连起来</span><h2>我的思维导图</h2><p>按考试和章节记录今天学到的内容，添加主题和分支。</p></div><button class="button primary" id="new-map">＋ 新建导图</button></div>
+        <div class="toolbar map-toolbar"><label>考试<select id="map-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>章节<select id="map-chapter"></select></label><button class="button quiet" id="rename-map">编辑中心主题</button><button class="button quiet" id="export-map">导出图片</button></div>
+        <div class="map-workspace card"><div class="map-canvas-wrap"><svg id="mindmap-svg" role="img" aria-label="思维导图画布"></svg><div class="map-empty" id="map-empty">还没有分支。选中中心主题后，添加第一个分支。</div></div>
+          <aside class="map-inspector"><div class="section-heading"><div><span class="eyebrow">当前主题</span><h3 id="selected-node-title">中心主题</h3></div></div><label class="field-label" for="node-text">主题文字</label><textarea id="node-text" rows="3" placeholder="输入这个知识点"></textarea><div class="inspector-actions"><button class="button primary" id="save-node">保存主题</button><button class="button quiet" id="add-child">＋ 添加子主题</button><button class="button danger-text" id="delete-node">删除主题</button></div><p class="helper-text">点画布中的任一主题即可编辑。导图会自动保存到本机。</p></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-exam">
+        <div class="page-intro"><div><span class="eyebrow">模拟正式答题</span><h2>模拟考试</h2><p>从已导入题库中随机抽题，提交后查看分数和解析。</p></div></div>
+        <div class="exam-columns">
+          <section class="card exam-setup" id="exam-setup"><span class="eyebrow">考试设置</span><h3>开始一套练习</h3><label>考试<select id="exam-module"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>抽题数量<select id="exam-count"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option></select></label><div class="exam-bank-info" id="exam-bank-info"></div><button class="button primary full" id="start-exam">开始模拟考试</button><button class="button quiet full" id="open-import">导入题库</button><p class="helper-text">题库尚未导入时，可以先体验 HI 的示例题。正式题目请导入自己的题库。</p></section>
+          <section class="card exam-history"><span class="eyebrow">练习记录</span><h3>最近成绩</h3><div id="exam-history-list" class="history-list"></div></section>
+        </div>
+        <section class="card exam-run hidden" id="exam-run"><div class="quiz-meta"><span class="pill" id="exam-run-label">HI 模拟</span><span id="exam-run-progress"></span></div><div class="exam-question" id="exam-question"></div><div class="answer-list" id="exam-answers"></div><div class="exam-run-actions"><button class="button quiet" id="exam-prev">上一题</button><span id="exam-answered-count"></span><button class="button primary" id="exam-next">下一题</button><button class="button primary hidden" id="submit-exam">提交试卷</button></div></section>
+        <section class="card exam-result hidden" id="exam-result"></section>
+      </section>
+
+      <section class="page" id="page-data">
+        <div class="page-intro"><div><span class="eyebrow">自己掌握学习资料</span><h2>备份与导入</h2><p>术语、导图、打卡记录和自定义题库都可以保存为文件。</p></div></div>
+        <div class="data-grid">
+          <section class="card data-card"><div class="data-icon">⇩</div><h3>备份学习数据</h3><p>下载 JSON 备份文件，可在另一台设备导入以转移当前学习进度。</p><button class="button primary" id="download-backup">下载备份文件</button></section>
+          <section class="card data-card"><div class="data-icon">⇧</div><h3>恢复或转移数据</h3><p>选择之前导出的备份文件，将学习进度和自定义内容导入当前设备。</p><label class="button quiet file-button">选择备份文件<input type="file" id="backup-file" accept=".json,application/json"></label></section>
+          <section class="card data-card wide"><div class="data-icon">☷</div><h3>导入模拟题库</h3><p>支持 JSON 或 CSV。每道题包含考试、题目、选项、正确答案和解析。导入后可按考试模块抽题。</p><div class="import-actions"><label class="button quiet file-button">选择题库文件<input type="file" id="question-file" accept=".json,.csv,application/json,text/csv"></label><button class="button quiet" id="download-template">下载题库模板</button></div><div class="import-status" id="import-status" aria-live="polite"></div>
+            <details class="format-details"><summary>查看题库格式示例</summary><pre>{
+  "questions": [
+    {
+      "exam": "HI",
+      "chapter": "Chapter 1",
+      "question": "题目内容",
+      "options": ["选项 A", "选项 B", "选项 C", "选项 D"],
+      "answer": 1,
+      "explanation": "答案解析"
+    }
+  ]
+}</pre><p>answer 从 0 开始计数：0 是第一个选项，1 是第二个选项。CSV 列名：exam,chapter,question,options,answer,explanation；options 用竖线 | 分隔。</p></details></section>
+          <section class="card data-card wide"><div class="data-icon">⌫</div><h3>清除本机数据</h3><p>清除当前浏览器保存的术语修改、导图、记录和导入题库。建议先下载备份。</p><button class="button danger" id="clear-data">清除当前设备数据</button></section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="term-dialog" class="modal"><form method="dialog" id="term-form"><div class="modal-head"><div><span class="eyebrow">自建词汇</span><h2 id="term-dialog-title">添加术语</h2></div><button class="icon-button close-modal" aria-label="关闭">×</button></div><input type="hidden" id="term-id"><label>考试<select id="term-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>章节<input id="term-chapter" required placeholder="如 Chapter 1"></label><label>英文术语<input id="term-en" required placeholder="英文词汇或短语"></label><label>中文解释<input id="term-zh" required placeholder="简短解释，便于记忆"></label><div class="modal-actions"><button class="button quiet close-modal">取消</button><button class="button primary" id="save-term" type="submit">保存</button></div></form></dialog>
+  <dialog id="map-dialog" class="modal"><form method="dialog" id="map-form"><div class="modal-head"><div><span class="eyebrow">新建导图</span><h2>选择章节</h2></div><button class="icon-button close-modal" aria-label="关闭">×</button></div><label>考试<select id="new-map-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>章节名称<input id="new-map-chapter" required value="Chapter 1"></label><label>中心主题<input id="new-map-title" required value="本章知识点"></label><div class="modal-actions"><button class="button quiet close-modal">取消</button><button class="button primary" id="create-map" type="submit">创建导图</button></div></form></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
