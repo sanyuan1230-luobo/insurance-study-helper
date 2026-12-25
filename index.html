@@ -91,6 +91,19 @@
       <section class="page" id="page-data">
         <div class="page-intro"><div><span class="eyebrow">自己掌握学习资料</span><h2>备份与导入</h2><p>术语、导图、打卡记录和自定义题库都可以保存为文件。</p></div></div>
         <div class="data-grid">
+          <section class="card data-card wide sync-card">
+            <div class="data-icon">⇄</div><h3>跨设备自动同步</h3>
+            <p>登录同一个账号后，术语、掌握情况、打卡、导图和模拟题库会同步到云端，并在其他设备更新。</p>
+            <div class="sync-status" id="sync-status">正在检查云端同步配置……</div>
+            <div class="sync-setup-note" id="sync-setup-note"></div>
+            <div class="sync-form" id="sync-form">
+              <label>邮箱<input type="email" id="sync-email" autocomplete="email" placeholder="用于各设备登录的邮箱"></label>
+              <label>密码<input type="password" id="sync-password" autocomplete="current-password" placeholder="至少 8 位"></label>
+              <div class="import-actions"><button class="button primary" id="sync-login">登录并同步</button><button class="button quiet" id="sync-signup">创建同步账号</button></div>
+            </div>
+            <div class="sync-account hidden" id="sync-account"><span id="sync-account-email"></span><div class="import-actions"><button class="button quiet" id="sync-now">立即同步</button><button class="button quiet" id="sync-logout">退出账号</button></div></div>
+            <p class="helper-text">每台设备用同一邮箱账号登录即可。云端仅保存你账号自己的学习数据；登录状态保存在当前浏览器。</p>
+          </section>
           <section class="card data-card"><div class="data-icon">⇩</div><h3>备份学习数据</h3><p>下载 JSON 备份文件，可在另一台设备导入以转移当前学习进度。</p><button class="button primary" id="download-backup">下载备份文件</button></section>
           <section class="card data-card"><div class="data-icon">⇧</div><h3>恢复或转移数据</h3><p>选择之前导出的备份文件，将学习进度和自定义内容导入当前设备。</p><label class="button quiet file-button">选择备份文件<input type="file" id="backup-file" accept=".json,application/json"></label></section>
           <section class="card data-card wide"><div class="data-icon">☷</div><h3>导入模拟题库</h3><p>支持 JSON 或 CSV。每道题包含考试、题目、选项、正确答案和解析。导入后可按考试模块抽题。</p><div class="import-actions"><label class="button quiet file-button">选择题库文件<input type="file" id="question-file" accept=".json,.csv,application/json,text/csv"></label><button class="button quiet" id="download-template">下载题库模板</button></div><div class="import-status" id="import-status" aria-live="polite"></div>
@@ -115,7 +128,10 @@
   <dialog id="term-dialog" class="modal"><form method="dialog" id="term-form"><div class="modal-head"><div><span class="eyebrow">自建词汇</span><h2 id="term-dialog-title">添加术语</h2></div><button class="icon-button close-modal" aria-label="关闭">×</button></div><input type="hidden" id="term-id"><label>考试<select id="term-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>章节<input id="term-chapter" required placeholder="如 Chapter 1"></label><label>英文术语<input id="term-en" required placeholder="英文词汇或短语"></label><label>中文解释<input id="term-zh" required placeholder="简短解释，便于记忆"></label><div class="modal-actions"><button class="button quiet close-modal">取消</button><button class="button primary" id="save-term" type="submit">保存</button></div></form></dialog>
   <dialog id="map-dialog" class="modal"><form method="dialog" id="map-form"><div class="modal-head"><div><span class="eyebrow">新建导图</span><h2>选择章节</h2></div><button class="icon-button close-modal" aria-label="关闭">×</button></div><label>考试<select id="new-map-exam"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>章节名称<input id="new-map-chapter" required value="Chapter 1"></label><label>中心主题<input id="new-map-title" required value="本章知识点"></label><div class="modal-actions"><button class="button quiet close-modal">取消</button><button class="button primary" id="create-map" type="submit">创建导图</button></div></form></dialog>
   <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="sync-config.js"></script>
   <script src="app.js"></script>
+  <script src="cloud-sync.js"></script>
 </body>
 </html>
 
