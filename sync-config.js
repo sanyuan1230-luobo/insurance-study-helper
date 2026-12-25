@@ -4,7 +4,7 @@
  * Never put a Supabase secret/service_role key here.
  */
 window.SUPABASE_CONFIG = Object.freeze({
-  url: '',
-  publishableKey: ''
+  url: 'https://lxqbdbtyolwnqhxcvsbu.supabase.co',
+  publishableKey: 'sb_publishable_tpBKqK2RJumqBY4ArnjhEw_Dd7QFs05'
 });
 
