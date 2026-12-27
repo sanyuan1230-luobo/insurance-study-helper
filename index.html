@@ -20,6 +20,7 @@
         <button class="nav-item active" data-page="study"><span>▣</span>每日背词</button>
         <button class="nav-item" data-page="mindmap"><span>✳</span>思维导图</button>
         <button class="nav-item" data-page="exam"><span>✓</span>模拟考试</button>
+        <button class="nav-item" data-page="textbook"><span>▤</span>教材</button>
         <button class="nav-item secondary" data-page="data"><span>⇅</span>备份与导入</button>
       </nav>
       <div class="sidebar-bottom">
@@ -86,6 +87,12 @@
         </div>
         <section class="card exam-run hidden" id="exam-run"><div class="quiz-meta"><span class="pill" id="exam-run-label">HI 模拟</span><span id="exam-run-progress"></span></div><div class="exam-question" id="exam-question"></div><div class="answer-list" id="exam-answers"></div><div class="exam-run-actions"><button class="button quiet" id="exam-prev">上一题</button><span id="exam-answered-count"></span><button class="button primary" id="exam-next">下一题</button><button class="button primary hidden" id="submit-exam">提交试卷</button></div></section>
         <section class="card exam-result hidden" id="exam-result"></section>
+      </section>
+
+      <section class="page" id="page-textbook">
+        <div class="page-intro"><div><span class="eyebrow">HI 官方总结</span><h2>教材</h2><p>按章节阅读英文原文或中文译文，可随时切换语言。</p></div></div>
+        <div class="toolbar textbook-toolbar"><label>章节<select id="textbook-chapter"></select></label><div class="textbook-switch" role="group" aria-label="教材语言"><button class="button primary" data-book-language="zh">中文译文</button><button class="button quiet" data-book-language="en">English 原文</button></div></div>
+        <article class="card textbook-card"><div class="textbook-meta" id="textbook-meta"></div><div class="textbook-content" id="textbook-content" aria-live="polite">教材载入中……</div></article>
       </section>
 
       <section class="page" id="page-data">
