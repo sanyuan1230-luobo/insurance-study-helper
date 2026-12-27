@@ -12,7 +12,7 @@ const seedTerms = [
   ['HI','Chapter 1','primary healthcare','基层医疗服务；新加坡医疗服务的主要类别之一'],
   ['HI','Chapter 1','hospital services','医院服务'],
   ['HI','Chapter 1','aged care services','老年护理服务'],
-  ['HI','Chapter 1','MediSave','保健储蓄；可帮助降低个人现金支出'],
+  ['HI','Chapter 1','MediSave','保健储蓄计划；新加坡中央公积金体系内用于支付合资格医疗费用的医疗储蓄安排'],
   ['HI','Chapter 1','Ministry of Health (MOH)','卫生部（MOH）；负责管理新加坡医疗保健体系的政府部门'],
   ['HI','Chapter 1','embarked on','启动；着手开展。原文指卫生部于 2016 年启动“三个超越”改革方向'],
   ['HI','Chapter 1','features','特点；特征。此处指 Healthier SG 的五项重点措施'],
