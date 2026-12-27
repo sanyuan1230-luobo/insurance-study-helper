@@ -1,4 +1,4 @@
-const CACHE='insurance-study-v5';
+const CACHE='insurance-study-v6';
 const FILES=['./','./index.html','./app.css','./app.js','./cloud-sync.js','./sync-config.js','./manifest.webmanifest','./icon.svg','./materials/hi-textbook.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key))))));
