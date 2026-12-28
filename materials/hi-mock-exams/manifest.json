@@ -1,0 +1,35 @@
+{
+  "exam": "HI",
+  "sets": [
+    {
+      "chapter": "2018 Mock Exam 1",
+      "file": "set-1.json",
+      "count": 50
+    },
+    {
+      "chapter": "2018 Mock Exam 2",
+      "file": "set-2.json",
+      "count": 50
+    },
+    {
+      "chapter": "2018 Mock Exam 3",
+      "file": "set-3.json",
+      "count": 50
+    },
+    {
+      "chapter": "2018 Mock Exam 4",
+      "file": "set-4.json",
+      "count": 50
+    },
+    {
+      "chapter": "HI 6th Edition Mock Paper v1.1",
+      "file": "set-5.json",
+      "count": 50
+    },
+    {
+      "chapter": "HI 5th Edition Mock Paper",
+      "file": "set-6.json",
+      "count": 50
+    }
+  ]
+}
