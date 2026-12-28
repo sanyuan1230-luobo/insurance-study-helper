@@ -372,7 +372,7 @@ const sampleQuestions = [
 ];
 
 function freshState(){const unique=new Map();seedTerms.forEach(t=>unique.set(`${t[0]}|${t[1]}|${t[2].toLowerCase()}`,t));return {terms:[...unique.values()].map((t,i)=>({id:'seed-'+i,exam:t[0],chapter:t[1],en:t[2],zh:t[3],builtIn:true})),mastery:{},checkins:[],maps:[],questions:[],history:[],dailySession:null,settings:{studyExam:'HI',studyChapter:'Chapter 1',limit:10,mapExam:'HI',mapChapter:'Chapter 1'}}}
-function mergeWithSeedTerms(incoming){const base=freshState(),terms=Array.isArray(incoming.terms)?[...incoming.terms]:[];for(const seed of base.terms){const exists=terms.some(t=>t.exam===seed.exam&&t.chapter===seed.chapter&&String(t.en).toLowerCase()===seed.en.toLowerCase());if(!exists)terms.push(seed)}return {...base,...incoming,terms,settings:{...base.settings,...(incoming.settings||{})}}}
+function mergeWithSeedTerms(incoming){const base=freshState(),terms=Array.isArray(incoming.terms)?[...incoming.terms]:[];for(const seed of base.terms){const index=terms.findIndex(t=>t.exam===seed.exam&&t.chapter===seed.chapter&&String(t.en).toLowerCase()===seed.en.toLowerCase());if(index<0)terms.push(seed);else if(terms[index].builtIn)terms[index]={...terms[index],zh:seed.zh}}return {...base,...incoming,terms,settings:{...base.settings,...(incoming.settings||{})}}}
 function loadState(){try{const raw=localStorage.getItem(KEY);if(!raw)return freshState();return mergeWithSeedTerms(JSON.parse(raw))}catch{return freshState()}}
 let state=loadState(), toastTimer=null, activeQuiz=null, activeExam=null, selectedNodeId=null;
 const $=id=>document.getElementById(id);
