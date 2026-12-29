@@ -50,7 +50,7 @@
       maps: mergeByKey(local.maps, cloud.maps, m => m.id, m => m.updated),
       questions: mergeByKey(local.questions, cloud.questions, q => q.id),
       checkins: [...new Set([...(cloud.checkins || []), ...(local.checkins || [])])].sort(),
-      history: mergeByKey(local.history, cloud.history, h => `${h.exam}|${h.date}|${h.score}|${h.total}`, h => h.date),
+      history: mergeByKey(local.history, cloud.history, h => `${h.exam}|${h.date}|${h.score}|${h.total}`, h => h.date).map(row => { const key = h => `${h.exam}|${h.date}|${h.score}|${h.total}`; const detailed = [...(local.history || []), ...(cloud.history || [])].find(item => key(item) === key(row) && Array.isArray(item.questions) && item.questions.length); return detailed && !(Array.isArray(row.questions) && row.questions.length) ? { ...row, questions: detailed.questions } : row; }),
       mastery: { ...(cloud.mastery || {}) }
     };
     for (const [id, localValue] of Object.entries(local.mastery || {})) {
