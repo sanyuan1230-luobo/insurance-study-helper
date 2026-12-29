@@ -2,6 +2,8 @@ const KEY = 'sg-insurance-study-v1';
 const EXAMS = ['HI', 'M9', 'M9A', 'RES5'];
 const COMMON_VOCABULARY = '常用词汇';
 const COMMON_VOCABULARY_TERMS = new Set(['insurer / insurance company','insured person','policyholder / policy owner','proposer / applicant','beneficiary','cover / coverage','benefit','claim','claim payout / claim payment','indemnity','compensation','sum insured','benefit limit / claim limit','premium']);
+const INSURANCE_TERMS = '保险术语';
+const INSURANCE_TERMS_TERMS = new Set(['insurer / insurance company','policyholder / policy owner','insured / insured person','proposer / applicant','beneficiary','financial needs analysis','advisory process','proposal / application','disclosure','underwriting','acceptance','policy issuance','effective date of cover','premium payment','grace period','policy servicing','endorsement','renewal','claim','claim notification','claim documents','claim assessment','benefit payable','expiry','cancellation','lapse','termination of cover','reinstatement','insurance policy contract','policy schedule','insuring clause / operative clause','general conditions','benefit provisions','exclusions','claim conditions','cover / coverage','sum insured','benefit limit / claim limit','deductible','co-insurance','waiting period']);
 const seedTerms = [
   ['HI','Chapter 1','healthcare system','医疗体系；理解政府、服务提供者与个人责任如何共同构成体系'],
   ['HI','Chapter 1','healthcare philosophy','医疗政策理念；总结页列出促进健康、个人责任、基本服务可负担、市场竞争和必要干预等目标'],
@@ -243,6 +245,48 @@ const seedTerms = [
   ['HI',COMMON_VOCABULARY,'sum insured','保险金额／保额；保单列明的保险金额，不代表每次理赔都必然支付该全额'],
   ['HI',COMMON_VOCABULARY,'benefit limit / claim limit','给付限额／理赔限额；某项给付或理赔可支付的最高金额'],
   ['HI',COMMON_VOCABULARY,'premium','保费；投保人为取得保险保障而按约定缴纳的费用'],
+
+  ['HI',INSURANCE_TERMS,'financial needs analysis','财务需求分析；了解客户的保障需要、预算、资源和保障缺口'],
+  ['HI',INSURANCE_TERMS,'advisory process','咨询流程；收集并分析客户情况，说明适合的保障建议'],
+  ['HI',INSURANCE_TERMS,'proposal / application','投保申请；申请人向保险公司提交的投保资料和请求'],
+  ['HI',INSURANCE_TERMS,'disclosure','披露／如实告知；提供与投保及风险评估有关的重要资料'],
+  ['HI',INSURANCE_TERMS,'underwriting','核保；保险公司评估风险并决定是否承保及适用条件'],
+  ['HI',INSURANCE_TERMS,'acceptance','接受投保申请；保险公司同意按确定条件承保'],
+  ['HI',INSURANCE_TERMS,'policy issuance','签发保单；保险公司正式出具保单合同文件'],
+  ['HI',INSURANCE_TERMS,'effective date of cover','保障生效日；保单保障开始适用的日期，以合同约定为准'],
+  ['HI',INSURANCE_TERMS,'premium payment','缴纳保费；按保单约定缴费以取得或维持保障'],
+  ['HI',INSURANCE_TERMS,'grace period','宽限期；保费到期后，条款允许补缴的规定期间'],
+  ['HI',INSURANCE_TERMS,'policy servicing','保单服务；保单生效后的查询、资料更新和日常维护'],
+  ['HI',INSURANCE_TERMS,'endorsement','批单；附加、修改或补充保单内容的书面文件'],
+  ['HI',INSURANCE_TERMS,'renewal','续保；按合同及续保条件延续保障'],
+  ['HI',INSURANCE_TERMS,'claim','理赔申请／索赔；向保险公司提出给付请求'],
+  ['HI',INSURANCE_TERMS,'claim notification','理赔通知；按条款要求及时告知保险公司发生了索赔事件'],
+  ['HI',INSURANCE_TERMS,'claim documents','理赔材料；供保险公司审核索赔的表格、证明和账单等资料'],
+  ['HI',INSURANCE_TERMS,'claim assessment','理赔审核；核对事故、保障条件、限额和应付金额'],
+  ['HI',INSURANCE_TERMS,'benefit payable','应付保险金／可给付利益；符合保单条件后保险公司应支付的金额或利益'],
+  ['HI',INSURANCE_TERMS,'expiry','期满；保单保障在约定期限结束'],
+  ['HI',INSURANCE_TERMS,'cancellation','取消／撤销；依保单规则结束保单'],
+  ['HI',INSURANCE_TERMS,'lapse','失效；常指未按要求缴费等原因导致保单保障中断'],
+  ['HI',INSURANCE_TERMS,'termination of cover','保障终止；保单约定的保障结束情形'],
+  ['HI',INSURANCE_TERMS,'reinstatement','复效；符合条件时恢复已失效保单的保障'],
+  ['HI',INSURANCE_TERMS,'insurer / insurance company','保险人／保险公司；承保并按保险合同承担约定责任的一方'],
+  ['HI',INSURANCE_TERMS,'policyholder / policy owner','保单持有人／投保人；拥有保单合同权利并通常负责缴费的人'],
+  ['HI',INSURANCE_TERMS,'insured / insured person','被保险人；其生命、健康或其他风险受到保单保障的人'],
+  ['HI',INSURANCE_TERMS,'proposer / applicant','投保申请人；提出保险申请的人，申请阶段不一定已成为保单持有人或被保险人'],
+  ['HI',INSURANCE_TERMS,'beneficiary','受益人；按保单指定领取保险金的人'],
+  ['HI',INSURANCE_TERMS,'insurance policy contract','保险合同；约定保险双方权利、义务、保障和限制的合同'],
+  ['HI',INSURANCE_TERMS,'policy schedule','保单资料表／明细表；列出保单号码、计划、期间、保费和保障限额等信息'],
+  ['HI',INSURANCE_TERMS,'insuring clause / operative clause','承保条款；说明承保范围及保险公司在什么条件下承担给付责任'],
+  ['HI',INSURANCE_TERMS,'general conditions','一般条款／一般条件；规定保单适用的共同要求和双方权利义务'],
+  ['HI',INSURANCE_TERMS,'benefit provisions','保险利益条款／给付条款；说明保障项目、给付条件和给付方式'],
+  ['HI',INSURANCE_TERMS,'exclusions','除外责任；保单明确不予承保或不予给付的情况'],
+  ['HI',INSURANCE_TERMS,'claim conditions','理赔条件；提出及获得理赔时必须满足的合同要求'],
+  ['HI',INSURANCE_TERMS,'cover / coverage','保障／承保范围；保单承保的风险、费用或情形'],
+  ['HI',INSURANCE_TERMS,'sum insured','保险金额／保额；保单列明的保险金额，不代表每次都会全额给付'],
+  ['HI',INSURANCE_TERMS,'benefit limit / claim limit','给付限额／理赔限额；某项保障或索赔可支付的最高金额'],
+  ['HI',INSURANCE_TERMS,'deductible','免赔额；保险公司开始计算给付前通常由被保险人先承担的金额'],
+  ['HI',INSURANCE_TERMS,'co-insurance','共同保险／共付比例；符合条件的费用由保险人与被保险人按约定比例分担'],
+  ['HI',INSURANCE_TERMS,'waiting period','等待期；保单生效后某些保障开始适用前必须经过的期间']
   ['HI','Chapter 10','rider','附加险／附加保障；附加在主保单上的保障，适用其自身条款和限额'],
   ['HI','Chapter 10','accident','意外事故；保单按定义认定的外来突发事件'],
   ['HI','Chapter 10','day of hospital confinement','住院日；按保单规则计算的住院日'],
@@ -382,7 +426,7 @@ function save(syncToCloud=true,touch=true){if(touch)state.updatedAt=new Date().t
 function todayKey(d=new Date()){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 function toast(message){const el=$('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function chapterOptions(exam,selected,includeMaps=false){let chapters=[...state.terms.filter(t=>t.exam===exam).map(t=>t.chapter)];if(includeMaps)chapters.push(...state.maps.filter(m=>m.exam===exam).map(m=>m.chapter));chapters=[...new Set(chapters)];if(!chapters.length)chapters=['Chapter 1'];chapters.sort((a,b)=>{const rank=v=>v===COMMON_VOCABULARY?1000:(v.match(/^Chapter (\d+)$/)?Number(v.match(/^Chapter (\d+)$/)[1]):2000);return rank(a)-rank(b)||a.localeCompare(b)});if(!chapters.includes(selected))selected=chapters[0];return {chapters,selected}}
+function chapterOptions(exam,selected,includeMaps=false){let chapters=[...state.terms.filter(t=>t.exam===exam).map(t=>t.chapter)];if(includeMaps)chapters.push(...state.maps.filter(m=>m.exam===exam).map(m=>m.chapter));chapters=[...new Set(chapters)];if(!chapters.length)chapters=['Chapter 1'];chapters.sort((a,b)=>{const rank=v=>v===COMMON_VOCABULARY?1000:(v===INSURANCE_TERMS?1001:(v.match(/^Chapter (\d+)$/)?Number(v.match(/^Chapter (\d+)$/)[1]):2000));return rank(a)-rank(b)||a.localeCompare(b)});if(!chapters.includes(selected))selected=chapters[0];return {chapters,selected}}
 function fillChapterSelect(id,exam,selected){const el=$(id);if(!el)return;const data=chapterOptions(exam,selected,id==='map-chapter');el.innerHTML=data.chapters.map(c=>`<option${c===data.selected?' selected':''}>${esc(c)}</option>`).join('');return data.selected}
 function init(){
   $('today-label').textContent=new Intl.DateTimeFormat('zh-CN',{weekday:'long',month:'long',day:'numeric'}).format(new Date());
