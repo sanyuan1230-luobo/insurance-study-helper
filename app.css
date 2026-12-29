@@ -14,3 +14,5 @@
 
 
 .history-record{border:1px solid #edf1ee;border-radius:9px;overflow:hidden;background:#fff}.history-record[open]{border-color:#d9e7df}.history-record .history-item{list-style:none;gap:12px}.history-record summary::-webkit-details-marker{display:none}.history-record summary::after{content:'⌄';color:#7a8a83;margin-left:8px}.history-record[open] summary::after{content:'⌃'}.history-record .history-item strong{display:grid;justify-items:end;gap:4px}.history-record .history-item small{font-size:9px;font-weight:500;color:#899791}.history-details{padding:0 12px 8px}.history-details .result-review{font-size:12px}.history-question-chapter{font-size:10px;color:#899791;margin-bottom:4px}.history-explanation{color:#315b4b;background:#f3f8f5;border-radius:7px;padding:8px 10px;margin-top:7px}.history-no-details{font-size:11px;color:#8a9690;padding:8px 2px}
+
+.result-unknown{color:#74847c}
