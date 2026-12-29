@@ -82,7 +82,7 @@
       <section class="page" id="page-exam">
         <div class="page-intro"><div><span class="eyebrow">模拟正式答题</span><h2>模拟考试</h2><p>从已导入题库中随机抽题，提交后查看分数和解析。</p></div></div>
         <div class="exam-columns">
-          <section class="card exam-setup" id="exam-setup"><span class="eyebrow">考试设置</span><h3>开始一套练习</h3><label>考试<select id="exam-module"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>试卷<select id="exam-set"><option value="">全部试卷（随机抽题）</option></select></label><label>抽题数量<select id="exam-count"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option></select></label><div class="exam-bank-info" id="exam-bank-info"></div><button class="button primary full" id="start-exam">开始模拟考试</button><button class="button quiet full" id="open-import">导入题库</button><p class="helper-text">选择具体试卷后可按原题序做满 50 题；选择“全部试卷”会随机抽题。</p></section>
+          <section class="card exam-setup" id="exam-setup"><span class="eyebrow">考试设置</span><h3>开始一套练习</h3><label>考试<select id="exam-module"><option>HI</option><option>M9</option><option>M9A</option><option>RES5</option></select></label><label>试卷<select id="exam-set"><option value="">全部试卷（随机抽题）</option></select></label><label>教材章节<select id="exam-chapter"><option value="">全部章节</option></select></label><label>抽题数量<select id="exam-count"><option value="10">10 题</option><option value="20">20 题</option><option value="30">30 题</option><option value="50">50 题</option></select></label><div class="exam-bank-info" id="exam-bank-info"></div><button class="button primary full" id="start-exam">开始模拟考试</button><button class="button quiet full" id="open-import">导入题库</button><p class="helper-text">可按原试卷做题，也可选择教材章节练习；两个条件可以同时选择。</p></section>
           <section class="card exam-history" id="exam-history"><span class="eyebrow">练习记录</span><h3>最近成绩</h3><div id="exam-history-list" class="history-list"></div></section>
         </div>
         <section class="card exam-run hidden" id="exam-run"><div class="quiz-meta"><span class="pill" id="exam-run-label">HI 模拟</span><span id="exam-run-progress"></span></div><div class="exam-question" id="exam-question"></div><div class="answer-list" id="exam-answers"></div><div class="exam-run-actions"><button class="button quiet" id="exam-prev">上一题</button><span id="exam-answered-count"></span><button class="button primary" id="exam-next">下一题</button><button class="button primary hidden" id="submit-exam">提交试卷</button></div></section>
@@ -137,7 +137,7 @@
   <div class="toast" id="toast" role="status"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="sync-config.js"></script>
-  <script src="app.js?v=hi-mock-5"></script>
+  <script src="app.js?v=chapter-practice-1"></script>
   <script src="cloud-sync.js"></script>
 </body>
 </html>
