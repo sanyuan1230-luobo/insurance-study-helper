@@ -229,6 +229,6 @@
     else showStatus('未登录；此设备数据暂存本机。', 'setup');
   });
 
-  window.CloudSync = { scheduleSave, syncNow: () => scheduleSave(0) };
+  const syncNow = () => { clearTimeout(saveTimer); syncQueue = syncQueue.catch(() => {}).then(uploadMergedState).catch(error => showStatus(`同步失败：${error.message || error}`, 'error')); return syncQueue; };\n  window.CloudSync = { scheduleSave, syncNow };
 })();
 
