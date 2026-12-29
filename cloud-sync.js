@@ -36,7 +36,11 @@
     for (const item of cloudRows) {
       if (!item) continue;
       const key = keyFn(item), old = rows.get(key);
-      if (!old || timestamp(timeFn(item)) >= timestamp(timeFn(old))) rows.set(key, item);
+      if (!old || timestamp(timeFn(item)) >= timestamp(timeFn(old))) {
+        rows.set(key, old?.questions?.length && !item.questions?.length ? { ...item, questions: old.questions } : item);
+      } else if (!old.questions?.length && item.questions?.length) {
+        rows.set(key, { ...old, questions: item.questions });
+      }
     }
     return [...rows.values()];
   }
@@ -50,7 +54,7 @@
       maps: mergeByKey(local.maps, cloud.maps, m => m.id, m => m.updated),
       questions: mergeByKey(local.questions, cloud.questions, q => q.id),
       checkins: [...new Set([...(cloud.checkins || []), ...(local.checkins || [])])].sort(),
-      history: mergeByKey(local.history, cloud.history, h => `${h.exam}|${h.date}|${h.score}|${h.total}`, h => h.date).map(row => { const key = h => `${h.exam}|${h.date}|${h.score}|${h.total}`; const detailed = [...(local.history || []), ...(cloud.history || [])].find(item => key(item) === key(row) && Array.isArray(item.questions) && item.questions.length); return detailed && !(Array.isArray(row.questions) && row.questions.length) ? { ...row, questions: detailed.questions } : row; }),
+      history: mergeByKey(local.history, cloud.history, h => `${h.exam}|${h.date}|${h.score}|${h.total}`, h => h.date),
       mastery: { ...(cloud.mastery || {}) }
     };
     for (const [id, localValue] of Object.entries(local.mastery || {})) {
@@ -229,6 +233,7 @@
     else showStatus('未登录；此设备数据暂存本机。', 'setup');
   });
 
-  const syncNow = () => { clearTimeout(saveTimer); syncQueue = syncQueue.catch(() => {}).then(uploadMergedState).catch(error => showStatus(`同步失败：${error.message || error}`, 'error')); return syncQueue; };\n  window.CloudSync = { scheduleSave, syncNow };
+  const syncNow = () => { clearTimeout(saveTimer); syncQueue = syncQueue.catch(() => {}).then(uploadMergedState).catch(error => showStatus(`同步失败：${error.message || error}`, 'error')); return syncQueue; };
+  window.CloudSync = { scheduleSave, syncNow };
 })();
 
