@@ -363,7 +363,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“ElderShield Supplement”。ElderShield／相关援助方案有各自的参保年龄、失能定义、等待期、给付金额和持续月数。按题目指定的计划版本和年份作答；IDAPE 等计划是为特定未能加入旧计划的人群提供援助，不应和普通长期护理保单混为一谈。"
+      "explanation": "题干翻译：在规定提取限额内，CPF成员可使用MediSave储蓄支付哪种保险的保费？\n选项翻译：A 住院现金保险；B 重大疾病保险；C ElderShield补充保险；D Integrated Shield Plan附加险。\n解析：答案是C。MediSave可在规定限额内支付ElderShield补充计划保费。住院现金险、重大疾病险及IP rider的保费一般不能因此直接从MediSave支付。"
     },
     {
       "id": "hi-mock-5-27",
@@ -377,7 +377,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“It is sized for all treatments in private hospitals.”。长期护理险用于应对长期失能和照护成本，给付通常与 ADL 能力及等待期等触发条件有关。要区分服务型与失能型给付、月／日给付以及保证续保、除外责任和现金价值等条款。"
+      "explanation": "题干翻译：关于MediShield Life，以下哪项说法错误？\n选项翻译：A 它的保障额度是为私立医院所有治疗设计的；B 它自2015年11月1日起取代原MediShield计划；C 它自动覆盖所有新加坡公民和永久居民；D 它是符合普遍覆盖原则的基础医疗保险计划。\n解析：答案是A。MediShield Life按基础保障设计，主要覆盖符合条件的公立医院补贴病房及治疗，不是为私立医院所有治疗费用全额设计。"
     },
     {
       "id": "hi-mock-5-28",
@@ -391,7 +391,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“S$100”。先区分哪些项目可用 MediSave 支付以及各自年度提取上限；超出可用额度的部分才由现金承担。题目给出的 MediShield Life 或特定计划额度需按题面计算，不能把所有保费都视为可用 MediSave 无限支付。"
+      "explanation": "题干翻译：45岁的Lee先生购买医疗保险，保费由MediShield Life部分S$1,000和私人保险公司的Integrated Shield Plan部分S$700组成。现金应缴多少？\n选项翻译：A S$100；B S$700；C S$1,000；D S$1,700。\n解析：答案是A。符合资格的MediShield Life保费部分可使用MediSave支付，但题设对应的年龄保费超过可用MediSave限额，超出部分S$100需现金缴纳；私人IP部分不能用MediSave支付，题目给定的现金额以该题所用限额为准。"
     },
     {
       "id": "hi-mock-5-29",
@@ -405,7 +405,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“The amount required for Mr Yeo’s BHS will not change for the rest of his life.”。Basic Healthcare Sum 是 MediSave 账户余额上限参考，用于医疗储备规划；达到规定年龄后的 BHS 通常不再随每年调整。它不是可随意提取的现金额度，需按 CPF 规则理解。"
+      "explanation": "题干翻译：Yeo先生是CPF成员，截至2017年1月1日已65岁。关于BHS，以下哪项建议正确？\n选项翻译：A 超出BHS的金额会转入其MediSave账户；B 其BHS余生不再变化；C 因已满65岁，BHS以内金额可现金提取；D BHS用于偿还其65岁时尚未清偿的住房贷款。\n解析：答案是B。按题目对应时期的规则，成员达到65岁后，其BHS金额固定，不再随年度上调。达到65岁并不意味着可把BHS以内余额作为现金提走。"
     },
     {
       "id": "hi-mock-5-30",
@@ -419,7 +419,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“up to a lifetime limit of S$15,000 per patient to pay for the ACP treatments”。MediSave 只能按规定为指定医疗费用或获准计划保费付款，并受提款限额约束；IP rider 等部分保费通常不能用 MediSave 支付。计算现金时要从总保费中扣除允许使用的额度。"
+      "explanation": "题干翻译：Law夫妇希望用MediSave支付在本地进行的辅助受孕程序（ACP），预计费用S$25,000。以下哪项正确？他们最多可使用MediSave：\n选项翻译：A 支付全部S$25,000；B 每位患者终身限额S$15,000；C 每位患者终身限额S$10,000；D 每位患者终身限额S$12,500。\n解析：答案是B。辅助受孕程序可在规定条件下使用MediSave，但受每位患者终身限额约束；题目给出的适用限额为S$15,000，因此不能支付全部S$25,000。"
     },
     {
       "id": "hi-mock-5-31",
@@ -433,7 +433,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“Medishield Life covers all pre-existing conditions, while IP may not cover such conditions.”。Integrated Shield Plan（IP）是在 MediShield Life 基础上由私人保险人提供的补充住院保障。MediShield Life 的基础保障按制度规则适用；私人 IP 的额外部分可能有独立核保、除外或加费。"
+      "explanation": "题干翻译：Lee先生同时享有MediShield Life和Integrated Shield Plan，并有既往病症。以下哪项说法正确？\n选项翻译：A IP承保所有既往病症，而MediShield Life不承保；B MediShield Life承保既往病症，而IP可能不承保；C 两者均承保所有既往病症，但MediShield Life保费更高；D 两者均承保所有既往病症，但MediShield Life设有子限额。\n解析：答案是B。MediShield Life对新加坡公民和永久居民提供基础保障，包括既往病症；私人IP则可能对既往病症施加除外责任、加费或其他核保条件。"
     },
     {
       "id": "hi-mock-5-32",
@@ -447,7 +447,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 5",
-      "explanation": "考点：Chapter 5。正确答案“S$400 per month for a maximum of 72 months”。ElderShield／相关援助方案有各自的参保年龄、失能定义、等待期、给付金额和持续月数。按题目指定的计划版本和年份作答；IDAPE 等计划是为特定未能加入旧计划的人群提供援助，不应和普通长期护理保单混为一谈。"
+      "explanation": "题干翻译：40岁的Ng先生于2008年10月1日加入ElderShield。若因失能需要长期护理，他将获得多少ElderShield给付？\n选项翻译：A 每月S$300，最多60个月；B 每月S$300，最多72个月；C 每月S$400，最多60个月；D 每月S$400，最多72个月。\n解析：答案是D。Ng先生在2008年加入，适用ElderShield 400计划，符合严重失能条件后每月给付S$400，最多72个月。"
     },
     {
       "id": "hi-mock-5-33",
@@ -461,7 +461,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“S$150 per month for up to 72 months”。ElderShield／相关援助方案有各自的参保年龄、失能定义、等待期、给付金额和持续月数。按题目指定的计划版本和年份作答；IDAPE 等计划是为特定未能加入旧计划的人群提供援助，不应和普通长期护理保单混为一谈。"
+      "explanation": "题干翻译：65岁的Ong先生因既往失能而未能加入ElderShield。若他发生严重失能，且人均家庭收入为S$2,000，他可通过老年人临时失能援助计划获得多少给付？\n选项翻译：A 每月S$150，最多72个月；B 每月S$150，最多60个月；C 每月S$250，最多72个月；D 每月S$250，最多60个月。\n解析：答案是A。题目所述计划为IDAPE，给付金额按收入条件分档；人均家庭收入S$2,000对应较低档每月S$150，最长72个月。"
     },
     {
       "id": "hi-mock-5-34",
@@ -475,7 +475,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“Medifund”。长期护理险用于应对长期失能和照护成本，给付通常与 ADL 能力及等待期等触发条件有关。要区分服务型与失能型给付、月／日给付以及保证续保、除外责任和现金价值等条款。"
+      "explanation": "题干翻译：政府于1993年4月设立的哪项基金，旨在帮助医疗账单面临经济困难的贫困新加坡人？\n选项翻译：A MediFund；B MediShield Life基金；C 社区健康援助计划；D 先锋世代失能援助计划。\n解析：答案是A。MediFund是政府设立的医疗安全网基金，为符合条件且仍难以承担医疗费用的人提供援助；它不是保险计划或常规医疗补贴项目。"
     },
     {
       "id": "hi-mock-5-35",
@@ -489,7 +489,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“10%”。共同保险是免赔额之后由被保险人按比例分担的部分。若题目给分段费率，应先扣免赔额，再分段逐段计算；保险人承担剩余可赔部分。"
+      "explanation": "题干翻译：35岁的新加坡公民Osman先生于2015年12月住院3天并接受阑尾手术。MediShield Life下可索赔金额S$3,000，免赔额S$1,500。其应承担的共同保险比例是多少？\n选项翻译：A 3%；B 5%；C 10%；D 15%。\n解析：答案是C。题目按MediShield Life共同保险分层规则考查：扣除免赔额后，相关费用落入适用10%共同保险档，因此比例为10%；共同保险比例与免赔额是两个不同的自付机制。"
     },
     {
       "id": "hi-mock-5-36",
@@ -503,7 +503,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 5",
-      "explanation": "考点：Chapter 5。正确答案“The insurer will pay the benefits, as the waiting period does not apply.”。ElderShield／相关援助方案有各自的参保年龄、失能定义、等待期、给付金额和持续月数。按题目指定的计划版本和年份作答；IDAPE 等计划是为特定未能加入旧计划的人群提供援助，不应和普通长期护理保单混为一谈。"
+      "explanation": "题干翻译：Ang女士加入ElderShield后，在保障开始的前60天内仅因意外而失能。关于给付，哪项说法正确？\n选项翻译：A 保险人会给付，因为没有等待期；B 保险人会给付，因为等待期不适用；C 保险人会给付，因为失能发生在30天等待期之后；D 保险人会终止保单并退还全部保费，因为失能发生在90天等待期内。\n解析：答案是B。ElderShield等待期对由意外导致的失能有例外处理，因此不能仅因发生在前60天就拒赔；该题的关键是意外例外，而不是普通疾病失能的等待期。"
     },
     {
       "id": "hi-mock-5-37",
@@ -517,7 +517,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“set forth the conditions under which the benefits are payable”。Insuring／Operative Clause 是保险人的核心承保承诺，说明在何种约定条件下提供保障或给付；保单明细、一般条件和利益条款分别承担其他作用。"
+      "explanation": "题干翻译：典型健康保险保单中的承保条款（Insuring Clause）有何作用？\n选项翻译：A 将保障限制在签发保单的国家；B 说明何种条件下保险金可支付；C 确定被保险人与保险人的合同权利；D 声明未缴保费则保单不生效。\n解析：答案是B。承保条款说明保险人承诺承保的风险及给付触发条件，是确定何时产生保险责任的核心条款。地域限制、双方权利和保费生效条件通常由其他条款处理。"
     },
     {
       "id": "hi-mock-5-38",
@@ -531,7 +531,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“optionally renewable”。Optionally Renewable 保单允许保险人在合同列明的续保节点（通常保单周年／保费到期日）决定是否续保；Guaranteed Renewable 则在满足缴费等条件时，保险人通常不能单独拒绝续保，但仍可按约定调整费率。"
+      "explanation": "题干翻译：哪类健康保险合同赋予保险人拒绝续保的权利？\n选项翻译：A 不可续保；B 每年可续保；C 可选择续保；D 保证续保。\n解析：答案是C。可选择续保（optionally renewable）由保险人决定是否在续保日继续承保；保证续保则通常要求保险人按条款续保，但可按合同规则调整费率。"
     },
     {
       "id": "hi-mock-5-39",
@@ -545,7 +545,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“Revocable Nomination.”。重大疾病险在被保险人确诊保单列明且符合具体定义的疾病后，按约定给付一笔保险金。是否仍有效、疾病是否承保及是否满足等待期／生存期等条件都要核对；加速型与附加型对基础寿险保额的影响不同。"
+      "explanation": "题干翻译：保单持有人购买含身故给付的重大疾病保险，希望指定受益人，同时保留保单所有权，并可无需受益人同意而更改、增删受益人。应作何种指定？\n选项翻译：A 信托指定；B 可撤销指定；C 不可撤销指定；D 可恢复指定。\n解析：答案是B。可撤销指定允许保单持有人在不需要受益人同意的情况下变更或撤销受益人安排，并保留保单控制权；信托或不可撤销指定会限制这种自由。"
     },
     {
       "id": "hi-mock-5-40",
@@ -559,7 +559,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 11",
-      "explanation": "考点：Chapter 11。正确答案“Mortality experience.”。健康保险定价主要依据预期发病率／索赔率（morbidity）和索赔成本，同时考虑年龄、保障范围、医疗通胀、管理费用、投资收入及持续率等。死亡率更常是寿险定价重点；参与率和团体健康状况会影响风险池及逆向选择。"
+      "explanation": "题干翻译：保险人计算健康保险保费时，以下哪项不是关键因素？\n选项翻译：A 投资收入；B 死亡率经验；C 承保利益范围；D 保费缴付方式。\n解析：答案是B。健康险主要依据发病率/理赔率、保障范围、费用和投资收益等因素厘定。死亡率经验更直接关联寿险风险，并非此题所问健康险保费计算的关键因素。"
     },
     {
       "id": "hi-mock-5-41",
@@ -573,7 +573,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“morbidity”。健康保险定价主要依据预期发病率／索赔率（morbidity）和索赔成本，同时考虑年龄、保障范围、医疗通胀、管理费用、投资收入及持续率等。死亡率更常是寿险定价重点；参与率和团体健康状况会影响风险池及逆向选择。"
+      "explanation": "题干翻译：健康保险核保主要关注什么？\n选项翻译：A 道德状况；B 发病率；C 持续率；D 退保/流失水平。\n解析：答案是B。健康险核保重点评估被保险人发生疾病或健康损失的概率，即发病率（morbidity）。死亡率是mortality，不能与morbidity混淆。"
     },
     {
       "id": "hi-mock-5-42",
@@ -587,7 +587,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“attending physician’s statement”。重大疾病险在被保险人确诊保单列明且符合具体定义的疾病后，按约定给付一笔保险金。是否仍有效、疾病是否承保及是否满足等待期／生存期等条件都要核对；加速型与附加型对基础寿险保额的影响不同。"
+      "explanation": "题干翻译：Tan先生在重大疾病投保书中说明自己正接受高血压治疗，核保人最可能要求哪份材料？\n选项翻译：A 财务报告；B 血液指标分析；C 主治医生证明；D 补充生活方式问卷。\n解析：答案是C。已有疾病且正在治疗时，主治医生证明（attending physician’s statement）可提供诊断、治疗、病情和预后等临床资料，帮助核保人评估风险。"
     },
     {
       "id": "hi-mock-5-43",
@@ -601,7 +601,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“financial situation”。失能收入险需核实收入与整体财务情况，因为给付旨在替代部分劳动收入，并应避免投保金额高于合理收入损失。健康险核保还需分别考虑医疗、职业、年龄等因素。"
+      "explanation": "题干翻译：核保大多数健康保险时，投保人的哪项通常不是核保人的关键考虑因素？\n选项翻译：A 年龄；B 业余活动；C 职业；D 财务状况。\n解析：答案是D。年龄、职业及高风险业余活动都可能影响健康风险或事故暴露。一般健康险核保中，财务状况通常不是与健康风险直接相关的核心因素。"
     },
     {
       "id": "hi-mock-5-44",
@@ -615,7 +615,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“Disability Income”。失能收入险主要在被保险人因失能无法工作、收入减少时按保单约定补偿部分收入。核保会关注职业、收入与拟投保给付是否相称；理赔和给付还受等待期、失能定义、给付期间及最高给付限制约束。"
+      "explanation": "题干翻译：投保人收入的规模和稳定性，是核保哪类保险的重要因素？\n选项翻译：A 长期护理保险；B 住院收入保险；C 医疗费用保险；D 失能收入保险。\n解析：答案是D。失能收入险以收入替代为目的，给付通常与收入水平挂钩；核保需确认收入金额和稳定性，避免保障额超过实际收入或产生过度保险。"
     },
     {
       "id": "hi-mock-5-45",
@@ -629,7 +629,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“A&H policies and life policies that provide A&H benefits”。MAS Notice 120 的核心是确保 A&H 产品销售中的适当披露、建议、客户决定记录和转换监控。客户选择与建议不同的产品时，需记录其决定并说明适合性责任；利益冲突、报酬和代表身份须按规定披露。"
+      "explanation": "题干翻译：MAS 120号通知包含关于披露信息及向保单持有人提供建议的强制要求和最佳实践标准，适用于哪类保单？\n选项翻译：A 仅寿险；B 仅意外与健康（A&H）险；C A&H保单及提供A&H利益的寿险；D A&H、投资连结及万能寿险。\n解析：答案是C。MAS 120针对意外与健康产品的销售及建议要求，也涵盖提供A&H利益的寿险保单；适用范围由产品所含保障决定。"
     },
     {
       "id": "hi-mock-5-46",
@@ -643,7 +643,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“direct insurance broker”。MAS Notice 120 的核心是确保 A&H 产品销售中的适当披露、建议、客户决定记录和转换监控。客户选择与建议不同的产品时，需记录其决定并说明适合性责任；利益冲突、报酬和代表身份须按规定披露。"
+      "explanation": "题干翻译：就MAS 120号通知而言，意外与健康保险中介包括哪一种？\n选项翻译：A 专属保险人；B 直接再保险人；C 直接保险经纪人；D 直接再保险经纪人。\n解析：答案是C。直接保险经纪人参与向客户安排或销售直接保险，属于相关保险中介；再保险业务面对保险机构间风险转移，不是此处定义的面向保单持有人的中介。"
     },
     {
       "id": "hi-mock-5-47",
@@ -657,7 +657,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“Medisave-approved”。MediSave 是 CPF 体系内的个人医疗储蓄账户，可用于规则允许的医疗支出及指定保费；MediShield Life 是风险共担的基础医疗保险。储蓄账户和保险计划功能不同。"
+      "explanation": "题干翻译：根据MAS 120号通知，直接保险人不得在其意外与健康保单名称、描述或标题中使用“Shield”，除非该保单属于哪类？\n选项翻译：A 获准使用MediSave；B 获准使用MediFund；C 获准使用MediShield；D 获准使用MediShield Life。\n解析：答案是A。题干考查名称使用限制的例外：该保单必须是MediSave-approved policy（获准使用MediSave的保单），而不是经MediFund或MediShield Life“批准”的类别。"
     },
     {
       "id": "hi-mock-5-48",
@@ -671,7 +671,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“go ahead with the client’s request, but document his decision and inform him that he is responsible to ensure that the product selected is suitable”。MAS Notice 120 的核心是确保 A&H 产品销售中的适当披露、建议、客户决定记录和转换监控。客户选择与建议不同的产品时，需记录其决定并说明适合性责任；利益冲突、报酬和代表身份须按规定披露。"
+      "explanation": "题干翻译：根据MAS 120，客户拒绝保险经纪人推荐的A&H产品，却要求购买另一种A&H产品，保险经纪人应如何处理？\n选项翻译：A 先让客户签免责声明再按要求办理；B 忽略客户要求并向其代表的保险人报告；C 按客户要求办理，同时记录其决定并告知客户须自行确保所选产品适合；D 要求客户另找经纪人确认产品最适合。\n解析：答案是C。经纪人应尊重客户的购买决定，同时完整记录建议与客户选择，并清楚告知相关适合性责任；不能用免责声明替代必要的建议和记录流程。"
     },
     {
       "id": "hi-mock-5-49",
@@ -685,7 +685,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“perform criminal due diligence”。MAS Notice 120 的核心是确保 A&H 产品销售中的适当披露、建议、客户决定记录和转换监控。客户选择与建议不同的产品时，需记录其决定并说明适合性责任；利益冲突、报酬和代表身份须按规定披露。"
+      "explanation": "题干翻译：根据MAS 120，向保单持有人提供健康保险建议的A&H中介不需要做哪项？\n选项翻译：A 进行需求分析；B 进行刑事尽职调查；C 进行“了解你的客户”分析；D 妥善记录并保存文件。\n解析：答案是B。销售建议需要需求分析、了解客户和留存记录；刑事尽职调查并非该通知所列的健康保险建议必备步骤。"
     },
     {
       "id": "hi-mock-5-50",
@@ -699,7 +699,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“The FA Rep helps the prospective client to uncover his needs and recommend su itable solutions for him.”。Needs selling 先通过事实调查了解客户的实际需要，再说明推荐产品如何回应这些需要；只讲产品特色、用限时折扣施压或用佣金返还吸引购买，都不等同于需求导向销售。"
+      "explanation": "题干翻译：作为财务顾问代表，以下哪种情况属于需求导向销售？\n选项翻译：A 代表与潜在客户的关系取决于客户有多喜欢他的产品；B 代表帮助客户发现需求并为其推荐合适方案；C 代表施加购买压力，客户不明白为何要买；D 代表假定客户需要其产品并直接作详细推荐。\n解析：答案是B。需求导向销售先识别客户实际需求，再推荐相匹配的方案；其余情形分别依赖个人好感、施压或未经分析便假设需求。"
     }
   ]
 }
