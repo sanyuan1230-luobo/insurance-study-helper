@@ -363,7 +363,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 6",
-      "explanation": "考点：Chapter 6。正确答案“In the event of Oscar being first diagnosed with brain cancer and who subsequently died three months later, the insurer will pay S$150,000.”。这类保障需求题先确定要补足的收入或医疗缺口，再把未来各期需要金额按预期投资回报折现；若给出通胀率，应先将未来支出递增。最后扣除已有保单或团体保障，避免重复计算。留意题目问的是总需求还是扣除现有保障后的新增需求。"
+      "explanation": "题干翻译：Oscar购买10年期、保额S$50,000的定期寿险，并附加S$100,000重大疾病额外给付附加险。发生承保事件时，以下哪项说法正确？\n选项翻译：A Oscar意外身故，保险人支付S$150,000；B Oscar意外完全永久失能，保险人支付S$50,000加红利；C 保单满10年时，保险人支付S$50,000加红利；D Oscar首次确诊脑癌，三个月后身故，保险人支付S$150,000。\n解析：答案是D。额外给付型重大疾病附加险在符合承保定义时给付附加的S$100,000，寿险身故责任再按保单给付S$50,000，合计S$150,000。定期寿险通常无满期现金价值，题目也未说明意外失能附加利益或红利。"
     },
     {
       "id": "hi-mock-6-27",
@@ -377,7 +377,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 8",
-      "explanation": "考点：Chapter 8。正确答案“Quantity of patients.”。新加坡医疗体系的政策重点是医疗服务的可及性、质量和可负担性，并结合个人责任、政府补助与风险共担。判断“不属于目标”时，排除把医疗费用责任全部转给商业保险人这类说法；分级病房补助也体现不同病房的补助安排。"
+      "explanation": "题干翻译：在管理式医疗（MHC）计划下，以下哪项不是控制医疗支出的常用手段？\n选项翻译：A 成本；B 可及性；C 护理质量；D 患者数量。\n解析：答案是D。管理式医疗会通过成本管理、服务可及性和护理质量管理支出；“患者数量”不是与成本、可及性、质量并列的典型控制维度。"
     },
     {
       "id": "hi-mock-6-28",
@@ -391,7 +391,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 8",
-      "explanation": "考点：Chapter 8。正确答案“Group”。团体保险以共同雇佣／团体关系汇集风险，核保会看团体组成、年龄性别结构、参与率及既往索赔经验。保费和保障由团体方案安排；分担保费、强制参加与员工自愿参加会影响成本和逆向选择风险。"
+      "explanation": "题干翻译：哪种HMO模式会与大型团体医疗执业机构签约，为成员提供医疗服务？\n选项翻译：A 员工型；B 团体型；C 网络型；D 独立执业者协会型。\n解析：答案是B。团体型HMO与大型团体医疗诊所或执业机构签约，由该机构为成员提供医疗服务；员工型则由HMO直接雇用医生。"
     },
     {
       "id": "hi-mock-6-29",
@@ -405,7 +405,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 8",
-      "explanation": "考点：Chapter 8。正确答案“PPO members can consult specialists without getting referrals.”。PPO 通过优选服务网络和协商费用控制成本，成员通常可在网络内外选择服务，网络外自付较高；通常不要求像 HMO 那样先由 gatekeeper 转诊。"
+      "explanation": "题干翻译：以下哪项是优先医疗服务提供者组织（PPO）的特点？\n选项翻译：A PPO使用初级保健医生作为守门人；B PPO成员自付费用较少；C PPO成员无需转诊即可看专科医生；D PPO对医疗服务提供者的选择限制更多。\n解析：答案是C。PPO通常允许成员直接就诊专科医生，不要求初级保健医生转诊。其网络内服务费用通常较低，但PPO并非比HMO更限制提供者选择。"
     },
     {
       "id": "hi-mock-6-30",
@@ -419,7 +419,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 8",
-      "explanation": "考点：Chapter 8。正确答案“Staff Model Health Maintenance Organisation”。医疗费用险按保单列明的合格医疗支出提供报销，具体仍受保障范围、限额、免赔额、共同保险、比例因子及除外责任约束。题目要按对应费用类别和条款条件判断，不能只凭“住院”就认定全额可赔。"
+      "explanation": "题干翻译：哪种安排成本控制最强，但医疗服务提供者选择自由度最低？\n选项翻译：A 服务点计划；B PPO；C 传统医疗费用保险；D 员工型HMO。\n解析：答案是D。员工型HMO由组织直接雇用医疗人员并集中安排服务，因此对成本控制力较强；成员通常需使用指定体系内的服务，选择自由度最低。"
     },
     {
       "id": "hi-mock-6-31",
@@ -433,7 +433,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“S$2,100”。先区分哪些项目可用 MediSave 支付以及各自年度提取上限；超出可用额度的部分才由现金承担。题目给出的 MediShield Life 或特定计划额度需按题面计算，不能把所有保费都视为可用 MediSave 无限支付。"
+      "explanation": "题干翻译：55岁的Richard计划用CPF MediSave支付年保费：IP S$2,500、ElderShield S$300、ElderShield补充险S$1,000。可提取限额分别为IP S$800、ElderShield无上限、补充险S$600。最大限度使用MediSave后，他还需现金支付多少？\n选项翻译：A S$0；B S$1,700；C S$2,100；D S$2,400。\n解析：答案是C。可由MediSave支付：IP S$800、ElderShield S$300、补充险S$600，合计S$1,700。总保费为S$3,800，因此现金支付3,800−1,700=S$2,100。"
     },
     {
       "id": "hi-mock-6-32",
@@ -447,7 +447,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“renounces his Singapore citizenship”。Integrated Shield Plan（IP）是在 MediShield Life 基础上由私人保险人提供的补充住院保障。MediShield Life 的基础保障按制度规则适用；私人 IP 的额外部分可能有独立核保、除外或加费。"
+      "explanation": "题干翻译：在什么情况下，MediShield保障不会续保？\n选项翻译：A 被保险人年满85岁；B 被保险人放弃新加坡公民身份；C 被保险人升级至Integrated Shield Plan；D 使用配偶的MediSave支付续保保费。\n解析：答案是B。旧MediShield方案与新加坡身份资格相关；放弃公民身份会失去该方案资格。使用配偶MediSave支付或加入IP本身不代表失去基础保障资格。"
     },
     {
       "id": "hi-mock-6-33",
@@ -461,7 +461,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "考点：Chapter 9。正确答案“A Private Integrated Shield Plan has no expiry age limit.”。Integrated Shield Plan（IP）是在 MediShield Life 基础上由私人保险人提供的补充住院保障。MediShield Life 的基础保障按制度规则适用；私人 IP 的额外部分可能有独立核保、除外或加费。"
+      "explanation": "题干翻译：私人Integrated Shield Plan与CPF MediShield计划有何不同？\n选项翻译：A 私人IP没有最高到期年龄限制；B 私人IP只能用现金支付；C 私人IP年度限额没有上限；D 私人IP专为公立医院B2和C级病房设计。\n解析：答案是A。私人IP可提供延续至较高年龄的保障，而MediShield基础计划有相应年龄/计划规则。IP保费可分为可用MediSave支付的部分和需现金支付的部分，且仍有年度限额，也可覆盖较高病房等级。"
     },
     {
       "id": "hi-mock-6-34",
@@ -475,7 +475,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 5",
-      "explanation": "考点：Chapter 5。正确答案“Talking.”。长期护理险的给付触发通常看被保险人是否无法独立完成保单列明的一定数量日常生活活动（ADLs），例如进食、穿衣、沐浴、如厕、移动和转移。疾病名称本身或普通语言能力不等于 ADL 触发条件。"
+      "explanation": "题干翻译：以下哪项不属于ElderShield所列的日常生活活动（ADLs）？\n选项翻译：A 说话；B 进食；C 洗澡；D 穿衣。\n解析：答案是A。ADLs通常包括洗澡、穿衣、如厕、移动、转移身体位置及进食等基本自理活动；说话不属于这一组标准活动。"
     },
     {
       "id": "hi-mock-6-35",
@@ -489,7 +489,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“represents the insurer’s promise to pay under the condit ions as specified in the policy”。先区分哪些项目可用 MediSave 支付以及各自年度提取上限；超出可用额度的部分才由现金承担。题目给出的 MediShield Life 或特定计划额度需按题面计算，不能把所有保费都视为可用 MediSave 无限支付。"
+      "explanation": "题干翻译：保险保单中的承保条款：\n选项翻译：A 包含保障生效日期；B 确认保单保证续保；C 说明保单持有人应缴的年度保费；D 代表保险人承诺在保单规定条件下给付。\n解析：答案是D。承保条款载明保险人的保障承诺及给付责任基础。生效日期、续保方式和保费金额通常在保单其他部分列明。"
     },
     {
       "id": "hi-mock-6-36",
@@ -503,7 +503,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“Policy document and Proposal form.”。Entire Contract Clause 说明哪些文件共同构成完整合同，通常包括正式保单文件和投保申请书及其附件。销售需求分析表或产品摘要一般不自动成为合同组成部分。"
+      "explanation": "题干翻译：健康保险保单中的“完整合同”由哪些文件构成？\n选项翻译：A 投保书和需求分析表；B 保单文件和投保书；C 产品摘要和需求分析表；D 保单文件和利益说明书。\n解析：答案是B。完整合同通常由正式保单及投保书等被纳入合同的文件组成。需求分析表和产品摘要主要用于销售/信息披露，不当然构成保单合同文本。"
     },
     {
       "id": "hi-mock-6-37",
@@ -517,7 +517,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 2",
-      "explanation": "考点：Chapter 2。正确答案“The Private Integrated Shield Plan will be the last payer in reimbursing the claim.”。按题目给出的金额、期间和限额逐步计算：先识别可赔费用或给付基数，再应用免赔额、共同保险、比例因子及最高限额。不要把被保险人承担部分和保险人最终给付混为一谈。"
+      "explanation": "题干翻译：John同时有私人IP和雇主提供的团体健康福利计划。住院后同时向两份保单索赔，如何结算？\n选项翻译：A 两计划按相同比例给付；B 两计划都向John全额支付索赔金额；C 私人IP最后支付；D 私人IP先按限额支付，团体计划再报销剩余金额。\n解析：答案是C。题目采用团体福利与个人医疗保险的协调给付规则：团体计划通常先作为主要付款方，个人IP作为后续付款方，在自身条款和限额内处理未获补偿部分，避免重复报销。"
     },
     {
       "id": "hi-mock-6-38",
@@ -531,7 +531,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 10",
-      "explanation": "考点：Chapter 10。正确答案“modifies the policy provision”。附加型重大疾病利益是在基础寿险保额之外增加一笔约定给付；只有符合条款定义的承保重大疾病才触发该利益，意外身故、TPD 或保单满期不能自动触发重大疾病附加利益。"
+      "explanation": "题干翻译：附加批单（endorsement）附着于保险保单后：\n选项翻译：A 没有法律效力；B 修改保单条款；C 独立于保单；D 无额外费用提供附加利益。\n解析：答案是B。批单是对原保单内容进行补充或修改的正式文件，纳入合同后具有相应法律效力；是否增加利益或保费要看批单内容。"
     },
     {
       "id": "hi-mock-6-39",
@@ -545,7 +545,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 11",
-      "explanation": "考点：Chapter 11。正确答案“higher; the medical claims costs for women are statistically higher than men”。健康保险定价主要依据预期发病率／索赔率（morbidity）和索赔成本，同时考虑年龄、保障范围、医疗通胀、管理费用、投资收入及持续率等。死亡率更常是寿险定价重点；参与率和团体健康状况会影响风险池及逆向选择。"
+      "explanation": "题干翻译：健康保险定价时，保险公司向女性收取比男性更高的费率，原因是：\n选项翻译：A 较低；女性统计寿命较长；B 较高；女性统计寿命较短；C 较低；女性医疗理赔成本统计上较低；D 较高；女性医疗理赔成本统计上较高。\n解析：答案是D。该题给定的定价依据是统计医疗理赔成本差异：女性相关医疗理赔成本较高，因此费率较高。寿命长短属于死亡率/寿命因素，不能替代医疗理赔经验。"
     },
     {
       "id": "hi-mock-6-40",
@@ -559,7 +559,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 11",
-      "explanation": "考点：Chapter 11。正确答案“morbidity”。健康保险定价主要依据预期发病率／索赔率（morbidity）和索赔成本，同时考虑年龄、保障范围、医疗通胀、管理费用、投资收入及持续率等。死亡率更常是寿险定价重点；参与率和团体健康状况会影响风险池及逆向选择。"
+      "explanation": "题干翻译：健康保险定价中最主要考虑哪种发生率？\n选项翻译：A 利率；B 通胀率；C 死亡率；D 发病率。\n解析：答案是D。健康险赔付主要由疾病发生及医疗利用情况驱动，因此发病率（morbidity rate）是核心定价因素；死亡率更直接用于寿险定价。"
     },
     {
       "id": "hi-mock-6-41",
@@ -573,7 +573,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“Disability Income”。失能收入险主要在被保险人因失能无法工作、收入减少时按保单约定补偿部分收入。核保会关注职业、收入与拟投保给付是否相称；理赔和给付还受等待期、失能定义、给付期间及最高给付限制约束。"
+      "explanation": "题干翻译：投保人的收入和整体财务状况，是核保哪种保险时最重要的因素？\n选项翻译：A 重大疾病保险；B 长期护理保险；C 医疗费用保险；D 失能收入保险。\n解析：答案是D。失能收入险需要把潜在给付与实际收入损失相匹配，防止过度保险，因此核保会重点审查收入来源、金额和财务状况。"
     },
     {
       "id": "hi-mock-6-42",
@@ -587,7 +587,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 12",
-      "explanation": "考点：Chapter 12。正确答案“taking all of the above actions”。核保人综合医疗、职业、财务、年龄和生活方式等信息，决定是否承保以及保费、除外或其他条件。不同险种重点不同：失能收入险看收入替代合理性，长期护理险看日常生活及认知风险，医疗险看医疗风险和既往病史。"
+      "explanation": "题干翻译：保险代表可以通过什么方式协助核保流程？\n选项翻译：A 了解保险人的核保指引；B 确定客户购买保单的动机和需求；C 确保投保书由投保人完整填写并签署；D 采取以上所有行动。\n解析：答案是D。保险代表应了解核保要求、确认客户需求，并确保申请资料完整准确、由投保人签署；这些工作都有助于保险人作出适当核保决定。"
     },
     {
       "id": "hi-mock-6-43",
@@ -601,7 +601,7 @@
       ],
       "answer": 3,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“all of the above information”。合规建议从客户事实调查、现有保障与保障缺口开始，记录需求和负担能力，再解释产品保障、限制、费用及选择理由。客户作出不同选择时应如实记录；不能把产品推销或单纯讲功能当成需求分析。"
+      "explanation": "题干翻译：保险代表销售意外与健康保险时，应披露什么？\n选项翻译：A 自己的姓名；B 任何利益冲突；C 所代表保险公司的名称；D 以上全部信息。\n解析：答案是D。销售时应让客户知道代表身份、所代表保险人以及可能影响建议客观性的利益冲突，帮助客户理解交易关系。"
     },
     {
       "id": "hi-mock-6-44",
@@ -615,7 +615,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“proceed with the request but document the client’s decision”。合规建议从客户事实调查、现有保障与保障缺口开始，记录需求和负担能力，再解释产品保障、限制、费用及选择理由。客户作出不同选择时应如实记录；不能把产品推销或单纯讲功能当成需求分析。"
+      "explanation": "题干翻译：销售A&H保单时，客户拒绝代表的建议并要求购买另一种A&H保单，代表应如何处理？\n选项翻译：A 拒绝要求并向主管报告；B 让客户另找代表；C 继续办理，但记录客户的决定；D 先让客户签免责书再办理。\n解析：答案是C。代表应记录已给出的建议以及客户自主选择的产品，并按规定继续处理。免责书不能替代合适的建议、披露和记录义务。"
     },
     {
       "id": "hi-mock-6-45",
@@ -629,7 +629,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“Your Guide to Health Insurance, and Product Summary”。合规建议从客户事实调查、现有保障与保障缺口开始，记录需求和负担能力，再解释产品保障、限制、费用及选择理由。客户作出不同选择时应如实记录；不能把产品推销或单纯讲功能当成需求分析。"
+      "explanation": "题干翻译：向客户或潜在客户营销A&H保单时，保险代表应提供哪些资料？\n选项翻译：A《健康保险与你》和产品摘要；B《健康保险与你》和利益说明书；C《健康保险指南》和产品摘要；D《健康保险指南》和利益说明书。\n解析：答案是C。题目所指披露材料为《Your Guide to Health Insurance》（《健康保险指南》）及产品摘要（Product Summary），帮助客户了解产品与主要条款。"
     },
     {
       "id": "hi-mock-6-46",
@@ -643,7 +643,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 13",
-      "explanation": "考点：Chapter 13。正确答案“Obtain written acceptances of the modified terms from policyholders.”。MAS Notice 120 的核心是确保 A&H 产品销售中的适当披露、建议、客户决定记录和转换监控。客户选择与建议不同的产品时，需记录其决定并说明适合性责任；利益冲突、报酬和代表身份须按规定披露。"
+      "explanation": "题干翻译：保险人修改保单关键条款时，以下哪项属于可接受的售后披露步骤？\n选项翻译：A 在网站发布条款变更通知；B 取得保单持有人对修改条款的书面接受；C 在报纸刊登变更广告；D 修改生效后才向每位保单持有人寄出书面通知。\n解析：答案是B。涉及关键条款修改时，应取得保单持有人对修改内容的书面接受，确保客户明确同意；仅在网站或报纸公告，或事后通知，不能替代个别同意。"
     },
     {
       "id": "hi-mock-6-47",
@@ -657,7 +657,7 @@
       ],
       "answer": 2,
       "topicChapter": "Chapter 14",
-      "explanation": "考点：Chapter 14。正确答案“Affordability of the client.”。新加坡医疗体系的政策重点是医疗服务的可及性、质量和可负担性，并结合个人责任、政府补助与风险共担。判断“不属于目标”时，排除把医疗费用责任全部转给商业保险人这类说法；分级病房补助也体现不同病房的补助安排。"
+      "explanation": "题干翻译：为潜在客户选择推荐保险产品时，最重要的考虑因素是什么？\n选项翻译：A 客户态度；B 客户生活方式；C 客户是否负担得起；D 客户的金融知识。\n解析：答案是C。推荐必须确保保费与客户财务能力相符，避免造成不可持续的保费负担。客户生活方式和知识水平有参考价值，但可负担性是题目要求的首要因素。"
     },
     {
       "id": "hi-mock-6-48",
@@ -671,7 +671,7 @@
       ],
       "answer": 1,
       "topicChapter": "Chapter 14",
-      "explanation": "考点：Chapter 14。正确答案“Rebecca explains how this product addresses the concerns of Samuel as stated in his fact-find form.”。Needs selling 先通过事实调查了解客户的实际需要，再说明推荐产品如何回应这些需要；只讲产品特色、用限时折扣施压或用佣金返还吸引购买，都不等同于需求导向销售。"
+      "explanation": "题干翻译：保险代表Rebecca向朋友Samuel推介健康保险，以下哪项体现需求导向销售？\n选项翻译：A 若Samuel购买，Rebecca返还一半佣金；B Rebecca解释产品如何回应Samuel在需求分析表中提出的顾虑；C Rebecca只讲产品特点及住院时的好处；D Rebecca催促Samuel购买，因为10%折扣一周后结束。\n解析：答案是B。需求导向销售应从客户已识别的需求出发，说明产品如何对应这些需求。返佣、单纯罗列功能或利用限时折扣施压，都没有完成需求匹配。"
     },
     {
       "id": "hi-mock-6-49",
@@ -685,7 +685,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 14",
-      "explanation": "考点：Chapter 14。正确答案“act as a safeguard against retrenchment”。应急储备应先帮助客户应付失业、收入中断和突发开支，避免因短期现金不足而无法持续缴保费。保险建议仍须依据需求和负担能力，不能用投机投资或大额消费替代应急资金。"
+      "explanation": "题干翻译：紧急备用金对客户很重要，因为它可以：\n选项翻译：A 在失业时提供保障；B 投入投机资产以获得较高回报；C 用来购买房屋首付款等大额物品；D 帮助客户向保险代表购买更贵的保单。\n解析：答案是A。紧急备用金用于应对失业、突发医疗或其他短期现金流中断，避免客户在困境中被迫借高息债或变卖长期资产。"
     },
     {
       "id": "hi-mock-6-50",
@@ -697,9 +697,9 @@
         "S$974,820",
         "S$1,500,000"
       ],
-      "answer": 1,
+      "answer": 0,
       "topicChapter": "Chapter 14",
-      "explanation": "考点：Chapter 14。正确答案“S$928,820”。这类保障需求题先确定要补足的收入或医疗缺口，再把未来各期需要金额按预期投资回报折现；若给出通胀率，应先将未来支出递增。最后扣除已有保单或团体保障，避免重复计算。留意题目问的是总需求还是扣除现有保障后的新增需求。"
+      "explanation": "题干翻译：Simon的需求分析资料：家庭月均生活费S$5,000、通胀率3%、投资回报率7%、需要收入25年、现有保险保障S$46,000。计算Simon还需要多少额外完全永久失能给付。\n选项翻译：A S$882,820；B S$928,820；C S$974,820；D S$1,500,000。\n解析：答案是A。先用生活费、通胀、投资回报和25年期限计算所需资本现值，题目对应总需求为S$928,820；再扣除现有保障S$46,000，额外保障需求为928,820−46,000=S$882,820。"
     }
   ]
 }
