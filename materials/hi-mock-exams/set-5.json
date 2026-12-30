@@ -391,7 +391,7 @@
       ],
       "answer": 0,
       "topicChapter": "Chapter 9",
-      "explanation": "题干翻译：45岁的Lee先生购买医疗保险，保费由MediShield Life部分S$1,000和私人保险公司的Integrated Shield Plan部分S$700组成。现金应缴多少？\n选项翻译：A S$100；B S$700；C S$1,000；D S$1,700。\n解析：答案是A。符合资格的MediShield Life保费部分可使用MediSave支付，但题设对应的年龄保费超过可用MediSave限额，超出部分S$100需现金缴纳；私人IP部分不能用MediSave支付，题目给定的现金额以该题所用限额为准。"
+      "explanation": "题干翻译：45岁的Lee先生购买医疗保险，保费由MediShield Life部分S$1,000和私人保险公司的Integrated Shield Plan部分S$700组成。现金应缴多少？\n选项翻译：A S$100；B S$700；C S$1,000；D S$1,700。\n解析：答案是A。MediShield Life与IP保费可在各自适用的MediSave提取限额内支付；按题目所依据的年龄限额，MediSave最多支付S$1,600。总保费S$1,700减去S$1,600，现金应付S$100。"
     },
     {
       "id": "hi-mock-5-29",
